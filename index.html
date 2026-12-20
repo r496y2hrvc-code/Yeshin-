@@ -314,6 +314,8 @@
   .sheetwrap{position:fixed;left:0;right:0;bottom:0;z-index:21;display:flex;justify-content:center;pointer-events:none}
   .sheet{width:100%;max-width:480px;max-height:92vh;max-height:92dvh;overflow-y:auto;-webkit-overflow-scrolling:touch;background:var(--card);border-radius:20px 20px 0 0;box-shadow:0 8px 28px rgb(0 0 0 / .14);padding:16px 18px calc(20px + env(safe-area-inset-bottom));transform:translateY(100%);opacity:0;visibility:hidden;transition:transform .18s ease-out,opacity .16s ease-out,visibility 0s linear .2s}
   .sheet.on{transform:translateY(0);opacity:1;visibility:visible;pointer-events:auto;transition:transform .18s ease-out,opacity .16s ease-out}
+  .sheetwrap.on{pointer-events:auto}
+  .sheetwrap.on .sheet{transform:translateY(0);opacity:1;visibility:visible;pointer-events:auto;transition:transform .18s ease-out,opacity .16s ease-out}
   .sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
   .sheet-head h2{font-size:19px;font-weight:750;letter-spacing:-0.02em}
   .closebtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 15px;border:none;border-radius:999px;background:var(--fill);color:var(--text);font-size:14.5px;font-weight:700;cursor:pointer;flex:0 0 auto;transition:transform .12s ease-out}
